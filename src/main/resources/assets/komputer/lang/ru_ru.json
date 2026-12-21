@@ -9,5 +9,7 @@
   "item.komputer.ssd": "SSD-диск",
   "item.komputer.power_supply": "Блок питания",
   "item.komputer.cable": "Компьютерный кабель",
-  "item.komputer.redstone_circuit": "Редстоун-схема"
+  "item.komputer.redstone_circuit": "Редстоун-схема",
+  "item.komputer.cooling_fan": "Вентилятор охлаждения",
+  "item.komputer.thermal_paste": "Термопаста"
 }
