@@ -20,7 +20,7 @@ public final class KomputerWorldFiles {
         try {
             Files.createDirectories(disksRoot);
             Files.createDirectories(komputerRoot.resolve("imports"));
-            KomputerMod.class.getLogger();
+            System.getLogger(KomputerWorldFiles.class.getName()).log(System.Logger.Level.INFO, "Komputer world folders are ready: " + komputerRoot);
         } catch (IOException exception) {
             throw new IllegalStateException("Could not create the Komputer world folders", exception);
         }
