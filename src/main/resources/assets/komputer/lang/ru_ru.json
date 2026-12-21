@@ -1,0 +1,13 @@
+{
+  "itemGroup.komputer.main": "Komputer",
+  "block.komputer.pc_case": "Корпус ПК",
+  "block.komputer.monitor": "Монитор",
+  "item.komputer.motherboard": "Материнская плата",
+  "item.komputer.cpu": "Процессор",
+  "item.komputer.ram": "Оперативная память",
+  "item.komputer.gpu": "Видеокарта",
+  "item.komputer.ssd": "SSD-диск",
+  "item.komputer.power_supply": "Блок питания",
+  "item.komputer.cable": "Компьютерный кабель",
+  "item.komputer.redstone_circuit": "Редстоун-схема"
+}
