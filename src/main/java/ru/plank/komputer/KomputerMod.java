@@ -42,6 +42,8 @@ public final class KomputerMod {
     public static final DeferredItem<Item> MOTHERBOARD = part("motherboard");
     public static final DeferredItem<Item> CABLE = part("cable");
     public static final DeferredItem<Item> REDSTONE_CIRCUIT = part("redstone_circuit");
+    public static final DeferredItem<Item> COOLING_FAN = part("cooling_fan");
+    public static final DeferredItem<Item> THERMAL_PASTE = part("thermal_paste");
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register(
             "main", () -> CreativeModeTab.builder()
@@ -59,6 +61,8 @@ public final class KomputerMod {
                         output.accept(POWER_SUPPLY.get());
                         output.accept(CABLE.get());
                         output.accept(REDSTONE_CIRCUIT.get());
+                        output.accept(COOLING_FAN.get());
+                        output.accept(THERMAL_PASTE.get());
                     }).build());
 
     public KomputerMod(IEventBus modBus) {
