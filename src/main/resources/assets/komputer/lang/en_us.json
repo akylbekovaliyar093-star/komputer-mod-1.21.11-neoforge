@@ -9,5 +9,7 @@
   "item.komputer.ssd": "SSD",
   "item.komputer.power_supply": "Power Supply",
   "item.komputer.cable": "Computer Cable",
-  "item.komputer.redstone_circuit": "Redstone Circuit"
+  "item.komputer.redstone_circuit": "Redstone Circuit",
+  "item.komputer.cooling_fan": "Cooling Fan",
+  "item.komputer.thermal_paste": "Thermal Paste"
 }
