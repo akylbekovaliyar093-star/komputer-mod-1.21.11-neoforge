@@ -16,10 +16,15 @@ public final class KomputerBooks {
 
     public static void onPlayerLogin(PlayerLoggedInEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer player)) return;
-        boolean alreadyHasGuide = player.getInventory().items.stream().anyMatch(stack -> {
-            WrittenBookContent content = stack.get(DataComponents.WRITTEN_BOOK_CONTENT);
-            return content != null && BOOK_TITLE.equals(content.title().raw());
-        });
+        var inventory = player.getInventory();
+        boolean alreadyHasGuide = false;
+        for (int slot = 0; slot < inventory.getContainerSize(); slot++) {
+            WrittenBookContent content = inventory.getItem(slot).get(DataComponents.WRITTEN_BOOK_CONTENT);
+            if (content != null && BOOK_TITLE.equals(content.title().raw())) {
+                alreadyHasGuide = true;
+                break;
+            }
+        }
         if (alreadyHasGuide) return;
 
         List<Filterable<Component>> pages = List.of(
