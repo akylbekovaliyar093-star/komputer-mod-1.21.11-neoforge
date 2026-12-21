@@ -1,0 +1,13 @@
+{
+  "itemGroup.komputer.main": "Komputer",
+  "block.komputer.pc_case": "PC Case",
+  "block.komputer.monitor": "Monitor",
+  "item.komputer.motherboard": "Motherboard",
+  "item.komputer.cpu": "Processor",
+  "item.komputer.ram": "RAM",
+  "item.komputer.gpu": "Graphics Card",
+  "item.komputer.ssd": "SSD",
+  "item.komputer.power_supply": "Power Supply",
+  "item.komputer.cable": "Computer Cable",
+  "item.komputer.redstone_circuit": "Redstone Circuit"
+}
