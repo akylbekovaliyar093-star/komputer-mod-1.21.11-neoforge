@@ -11,5 +11,17 @@
   "item.komputer.cable": "Компьютерный кабель",
   "item.komputer.redstone_circuit": "Редстоун-схема",
   "item.komputer.cooling_fan": "Вентилятор охлаждения",
-  "item.komputer.thermal_paste": "Термопаста"
+  "item.komputer.thermal_paste": "Термопаста",
+  "item.komputer.gpu_2gb": "Видеокарта 2 GB",
+  "item.komputer.gpu_4gb": "Видеокарта 4 GB",
+  "item.komputer.gpu_8gb": "Видеокарта 8 GB",
+  "item.komputer.gpu_16gb": "Видеокарта 16 GB",
+  "item.komputer.ram_4gb": "Оперативная память 4 GB",
+  "item.komputer.ram_8gb": "Оперативная память 8 GB",
+  "item.komputer.ram_16gb": "Оперативная память 16 GB",
+  "item.komputer.ram_32gb": "Оперативная память 32 GB",
+  "item.komputer.ssd_128gb": "SSD 128 GB",
+  "item.komputer.ssd_256gb": "SSD 256 GB",
+  "item.komputer.ssd_512gb": "SSD 512 GB",
+  "item.komputer.ssd_1tb": "SSD 1 TB"
 }

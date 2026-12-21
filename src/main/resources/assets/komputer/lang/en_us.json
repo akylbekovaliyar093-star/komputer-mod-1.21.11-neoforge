@@ -11,5 +11,17 @@
   "item.komputer.cable": "Computer Cable",
   "item.komputer.redstone_circuit": "Redstone Circuit",
   "item.komputer.cooling_fan": "Cooling Fan",
-  "item.komputer.thermal_paste": "Thermal Paste"
+  "item.komputer.thermal_paste": "Thermal Paste",
+  "item.komputer.gpu_2gb": "2 GB Graphics Card",
+  "item.komputer.gpu_4gb": "4 GB Graphics Card",
+  "item.komputer.gpu_8gb": "8 GB Graphics Card",
+  "item.komputer.gpu_16gb": "16 GB Graphics Card",
+  "item.komputer.ram_4gb": "4 GB RAM",
+  "item.komputer.ram_8gb": "8 GB RAM",
+  "item.komputer.ram_16gb": "16 GB RAM",
+  "item.komputer.ram_32gb": "32 GB RAM",
+  "item.komputer.ssd_128gb": "128 GB SSD",
+  "item.komputer.ssd_256gb": "256 GB SSD",
+  "item.komputer.ssd_512gb": "512 GB SSD",
+  "item.komputer.ssd_1tb": "1 TB SSD"
 }

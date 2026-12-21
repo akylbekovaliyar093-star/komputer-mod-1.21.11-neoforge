@@ -1,1 +1,104 @@
-{"parent":"minecraft:item/generated","textures":{"layer0":"minecraft:item/repeater"}}
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/redstone"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        1,
+        2
+      ],
+      "to": [
+        14,
+        3,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#layer0"
+        },
+        "south": {
+          "texture": "#layer0"
+        },
+        "east": {
+          "texture": "#layer0"
+        },
+        "west": {
+          "texture": "#layer0"
+        },
+        "up": {
+          "texture": "#layer0"
+        },
+        "down": {
+          "texture": "#layer0"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        3,
+        4
+      ],
+      "to": [
+        7,
+        5,
+        7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#layer0"
+        },
+        "south": {
+          "texture": "#layer0"
+        },
+        "east": {
+          "texture": "#layer0"
+        },
+        "west": {
+          "texture": "#layer0"
+        },
+        "up": {
+          "texture": "#layer0"
+        },
+        "down": {
+          "texture": "#layer0"
+        }
+      }
+    },
+    {
+      "from": [
+        9,
+        3,
+        9
+      ],
+      "to": [
+        12,
+        5,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#layer0"
+        },
+        "south": {
+          "texture": "#layer0"
+        },
+        "east": {
+          "texture": "#layer0"
+        },
+        "west": {
+          "texture": "#layer0"
+        },
+        "up": {
+          "texture": "#layer0"
+        },
+        "down": {
+          "texture": "#layer0"
+        }
+      }
+    }
+  ]
+}

@@ -1,1 +1,104 @@
-{"parent":"minecraft:item/generated","textures":{"layer0":"minecraft:item/iron_nugget"}}
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/iron_ingot"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        2,
+        3
+      ],
+      "to": [
+        14,
+        5,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#layer0"
+        },
+        "south": {
+          "texture": "#layer0"
+        },
+        "east": {
+          "texture": "#layer0"
+        },
+        "west": {
+          "texture": "#layer0"
+        },
+        "up": {
+          "texture": "#layer0"
+        },
+        "down": {
+          "texture": "#layer0"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        1,
+        4
+      ],
+      "to": [
+        5,
+        2,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#layer0"
+        },
+        "south": {
+          "texture": "#layer0"
+        },
+        "east": {
+          "texture": "#layer0"
+        },
+        "west": {
+          "texture": "#layer0"
+        },
+        "up": {
+          "texture": "#layer0"
+        },
+        "down": {
+          "texture": "#layer0"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        1,
+        4
+      ],
+      "to": [
+        13,
+        2,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#layer0"
+        },
+        "south": {
+          "texture": "#layer0"
+        },
+        "east": {
+          "texture": "#layer0"
+        },
+        "west": {
+          "texture": "#layer0"
+        },
+        "up": {
+          "texture": "#layer0"
+        },
+        "down": {
+          "texture": "#layer0"
+        }
+      }
+    }
+  ]
+}
