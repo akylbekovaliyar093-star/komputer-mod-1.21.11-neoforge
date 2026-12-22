@@ -3,7 +3,7 @@
   "textures": {
     "layer0": "minecraft:block/black_concrete",
     "board": "minecraft:block/black_concrete",
-    "chip": "minecraft:block:iron_block",
+    "chip": "minecraft:block/iron_block",
     "gold": "minecraft:block/yellow_concrete"
   },
   "elements": [
