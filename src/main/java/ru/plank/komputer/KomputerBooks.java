@@ -11,7 +11,7 @@ import net.minecraft.world.item.component.WrittenBookContent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent.PlayerLoggedInEvent;
 
 public final class KomputerBooks {
-    private static final String BOOK_TITLE = "Komputer recipes 0.2.1 Alpha Continuation";
+    private static final String BOOK_TITLE = "Komputer Recipes 0.2.1";
     private KomputerBooks() {}
 
     public static void onPlayerLogin(PlayerLoggedInEvent event) {
