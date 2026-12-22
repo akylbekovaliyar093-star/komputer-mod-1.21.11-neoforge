@@ -1,1 +1,26 @@
-{"type":"minecraft:crafting_shaped","pattern":["IRI","RDR","IRI"],"key":{"I":{"item":"minecraft:iron_ingot"},"R":{"item":"minecraft:redstone"},"D":{"item":"minecraft:diamond"}},"result":{"id":"komputer:cpu","count":1}}
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "RDR",
+    "IRI"
+  ],
+  "key": {
+    "I": {
+      "type": "minecraft:item",
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "type": "minecraft:item",
+      "item": "minecraft:redstone"
+    },
+    "D": {
+      "type": "minecraft:item",
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "komputer:cpu",
+    "count": 1
+  }
+}
