@@ -1,1 +1,26 @@
-{"type":"minecraft:crafting_shaped","pattern":["GGG","IRI","III"],"key":{"G":{"item":"minecraft:glass_pane"},"I":{"item":"minecraft:iron_ingot"},"R":{"item":"minecraft:redstone"}},"result":{"id":"komputer:monitor","count":1}}
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "IRI",
+    "III"
+  ],
+  "key": {
+    "G": {
+      "type": "minecraft:item",
+      "item": "minecraft:glass_pane"
+    },
+    "I": {
+      "type": "minecraft:item",
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "type": "minecraft:item",
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "komputer:monitor",
+    "count": 1
+  }
+}
