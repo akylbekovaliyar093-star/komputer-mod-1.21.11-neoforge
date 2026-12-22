@@ -28,6 +28,7 @@ public final class KomputerBooks {
             page("ВИДЕОКАРТА 8 GB\nABA / BCB / ABA\nA — золото\nB — редстоун\nC — алмаз\n\nВИДЕОКАРТА 16 GB\nABA / BCB / ABA\nA — золото, B — алмаз, C — изумруд."),
             page("RAM 4 GB\nAAA / BCB / AAA\nA — железо\nB — редстоун\nC — кварц\n\nRAM 8 GB\nAAA / BCB / AAA\nA — железо, B — золото, C — кварц."),
             page("RAM 16 GB\nAAA / BCB / AAA\nA — золото\nB — редстоун\nC — алмаз\n\nRAM 32 GB\nAAA / BCB / AAA\nA — золото, B — алмаз, C — изумруд."),
+            page("БАЗОВАЯ RAM (2 ШТ.)\\nIRI / IRI\\nI — железный самородок\\nR — редстоун."),
             page("SSD 128 GB\nABA / CDC / ABA\nA — железо\nB — редстоун\nC — кварц\nD — редстоун\n\nSSD 256 GB\nA — железо, B — золото, C — кварц, D — редстоун."),
             page("SSD 512 GB\nABA / CDC / ABA\nA — золото\nB — алмаз\nC — редстоун\nD — редстоун\n\nSSD 1 TB\nA — золото, B — алмаз, C — изумруд, D — редстоун."),
             page("ПРОЦЕССОР\nIRI / RDR / IRI\nI — железный слиток\nR — редстоун\nD — алмаз\n\nМАТЕРИНСКАЯ ПЛАТА\nТот же рецепт: IRI / RDR / IRI."),
