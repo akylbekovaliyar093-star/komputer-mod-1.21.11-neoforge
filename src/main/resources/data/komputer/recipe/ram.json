@@ -1,1 +1,21 @@
-{"type":"minecraft:crafting_shaped","pattern":["IRI","IRI"],"key":{"I":{"item":"minecraft:iron_nugget"},"R":{"item":"minecraft:redstone"}},"result":{"id":"komputer:ram","count":2}}
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "IRI"
+  ],
+  "key": {
+    "I": {
+      "type": "minecraft:item",
+      "item": "minecraft:iron_nugget"
+    },
+    "R": {
+      "type": "minecraft:item",
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "komputer:ram",
+    "count": 2
+  }
+}
