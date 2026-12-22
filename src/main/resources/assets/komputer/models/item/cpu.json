@@ -1,70 +1,138 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "minecraft:item/iron_ingot"
+    "layer0": "minecraft:block/iron_block",
+    "base": "minecraft:block/black_concrete",
+    "lid": "minecraft:block/light_gray_concrete",
+    "mark": "minecraft:block/blue_concrete",
+    "pins": "minecraft:block/yellow_concrete"
   },
   "elements": [
     {
       "from": [
-        3,
         2,
+        1,
+        2
+      ],
+      "to": [
+        14,
+        4,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        4,
         3
       ],
       "to": [
         13,
-        5,
+        7,
         13
       ],
       "faces": {
         "north": {
-          "texture": "#layer0"
+          "texture": "#lid"
         },
         "south": {
-          "texture": "#layer0"
+          "texture": "#lid"
         },
         "east": {
-          "texture": "#layer0"
+          "texture": "#lid"
         },
         "west": {
-          "texture": "#layer0"
+          "texture": "#lid"
         },
         "up": {
-          "texture": "#layer0"
+          "texture": "#lid"
         },
         "down": {
-          "texture": "#layer0"
+          "texture": "#lid"
         }
       }
     },
     {
       "from": [
         5,
-        1,
+        7,
         5
       ],
       "to": [
         11,
-        2,
+        8,
         11
       ],
       "faces": {
         "north": {
-          "texture": "#layer0"
+          "texture": "#mark"
         },
         "south": {
-          "texture": "#layer0"
+          "texture": "#mark"
         },
         "east": {
-          "texture": "#layer0"
+          "texture": "#mark"
         },
         "west": {
-          "texture": "#layer0"
+          "texture": "#mark"
         },
         "up": {
-          "texture": "#layer0"
+          "texture": "#mark"
         },
         "down": {
-          "texture": "#layer0"
+          "texture": "#mark"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        1,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pins"
+        },
+        "south": {
+          "texture": "#pins"
+        },
+        "east": {
+          "texture": "#pins"
+        },
+        "west": {
+          "texture": "#pins"
+        },
+        "up": {
+          "texture": "#pins"
+        },
+        "down": {
+          "texture": "#pins"
         }
       }
     }
