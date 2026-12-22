@@ -11,34 +11,36 @@ import net.minecraft.world.item.component.WrittenBookContent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent.PlayerLoggedInEvent;
 
 public final class KomputerBooks {
-    private static final String BOOK_TITLE = "NVIDIA recipes";
+    private static final String BOOK_TITLE = "Komputer recipes 0.2.1 Alpha Continuation";
     private KomputerBooks() {}
 
     public static void onPlayerLogin(PlayerLoggedInEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer player)) return;
         var inventory = player.getInventory();
-        boolean alreadyHasGuide = false;
         for (int slot = 0; slot < inventory.getContainerSize(); slot++) {
             WrittenBookContent content = inventory.getItem(slot).get(DataComponents.WRITTEN_BOOK_CONTENT);
-            if (content != null && BOOK_TITLE.equals(content.title().raw())) {
-                alreadyHasGuide = true;
-                break;
-            }
+            if (content != null && BOOK_TITLE.equals(content.title().raw())) return;
         }
-        if (alreadyHasGuide) return;
 
         List<Filterable<Component>> pages = List.of(
-            page("NVIDIA recipes\n\nKomputer Alpha 0.2.0\n\nКнига рецептов компьютерных деталей. Собирай ПК из компонентов и выбирай их мощность."),
-            page("ВИДЕОКАРТЫ\n\n2 GB — железо + редстоун + лазурит.\n4 GB — железо + редстоун + алмаз.\n8 GB — золото + редстоун + алмаз.\n16 GB — золото + алмазы + изумруды."),
-            page("ОПЕРАТИВНАЯ ПАМЯТЬ\n\n4 GB — железо + редстоун + кварц.\n8 GB — железо + золото + кварц.\n16 GB — золото + редстоун + алмаз.\n32 GB — золото + алмазы + изумруды."),
-            page("SSD НАКОПИТЕЛИ\n\n128 GB — железо + редстоун + кварц.\n256 GB — железо + золото + кварц.\n512 GB — золото + алмаз + редстоун.\n1 TB — золото + алмазы + изумруды."),
-            page("ДРУГИЕ ДЕТАЛИ\n\nПроцессор, материнская плата, корпус, монитор, блок питания, кабель и редстоун-схема создаются на верстаке. Вентилятор и термопаста относятся к охлаждению."),
-            page("ПРИМЕЧАНИЕ\n\nВ этой Alpha-сборке добавлены варианты объёма и 3D-модели предметов. Полная сборка ПК, установка компонентов и расчёт производительности будут развиваться в следующих версиях.")
+            page("KOMPUTER\nALPHA CONTINUATION 0.2.1\n\nПолный справочник рецептов деталей.\n\nСетка верстака показана сверху вниз. Пробел — пустая ячейка."),
+            page("ВИДЕОКАРТА 2 GB\nABA / BCB / ABA\nA — железный слиток\nB — редстоун\nC — лазурит\n\nВИДЕОКАРТА 4 GB\nABA / BCB / ABA\nA — железо, B — редстоун, C — алмаз."),
+            page("ВИДЕОКАРТА 8 GB\nABA / BCB / ABA\nA — золото\nB — редстоун\nC — алмаз\n\nВИДЕОКАРТА 16 GB\nABA / BCB / ABA\nA — золото, B — алмаз, C — изумруд."),
+            page("RAM 4 GB\nAAA / BCB / AAA\nA — железо\nB — редстоун\nC — кварц\n\nRAM 8 GB\nAAA / BCB / AAA\nA — железо, B — золото, C — кварц."),
+            page("RAM 16 GB\nAAA / BCB / AAA\nA — золото\nB — редстоун\nC — алмаз\n\nRAM 32 GB\nAAA / BCB / AAA\nA — золото, B — алмаз, C — изумруд."),
+            page("SSD 128 GB\nABA / CDC / ABA\nA — железо\nB — редстоун\nC — кварц\nD — редстоун\n\nSSD 256 GB\nA — железо, B — золото, C — кварц, D — редстоун."),
+            page("SSD 512 GB\nABA / CDC / ABA\nA — золото\nB — алмаз\nC — редстоун\nD — редстоун\n\nSSD 1 TB\nA — золото, B — алмаз, C — изумруд, D — редстоун."),
+            page("ПРОЦЕССОР\nIRI / RDR / IRI\nI — железный слиток\nR — редстоун\nD — алмаз\n\nМАТЕРИНСКАЯ ПЛАТА\nТот же рецепт: IRI / RDR / IRI."),
+            page("БАЗОВАЯ ВИДЕОКАРТА\nIRI / RDR / IRI\nI — железный слиток\nR — редстоун\nD — алмаз\n\nБАЗОВЫЙ SSD\nIII / RDR / III\nI — железо, R — редстоун, D — алмаз."),
+            page("КОРПУС ПК\nIII / I·I / III\nI — железный слиток\n\nМОНИТОР\nGGG / IRI / III\nG — стеклянная панель\nI — железный слиток\nR — редстоун."),
+            page("БЛОК ПИТАНИЯ\nIII / RCR / III\nI — железный слиток\nR — редстоун\nC — медный слиток\n\nВЕНТИЛЯТОР\n·I· / ICI / ·I·\nI — железо, C — медь."),
+            page("КАБЕЛЬ (4 ШТ.)\n·C· / IRI / ·C·\nC — медный слиток\nI — железный самородок\nR — редстоун\n\nРЕДСТОУН-СХЕМА\nIRI / RCR / IRI\nI — железный самородок, R — редстоун, C — медный слиток."),
+            page("ТЕРМОПАСТА\nБесформенный рецепт:\nслизневый шарик + редстоун + кварц.\n\nВ этой книге перечислены все рецепты из набора данных Komputer 0.2.1 Alpha Continuation.")
         );
         ItemStack book = new ItemStack(Items.WRITTEN_BOOK);
         book.set(DataComponents.WRITTEN_BOOK_CONTENT,
-            new WrittenBookContent(Filterable.passThrough(BOOK_TITLE), "Aliyar team", 0, pages, true));
-        if (!player.getInventory().add(book)) player.drop(book, false);
+            new WrittenBookContent(Filterable.passThrough(BOOK_TITLE), "gpt aliyar", 0, pages, true));
+        if (!inventory.add(book)) player.drop(book, false);
     }
 
     private static Filterable<Component> page(String text) {
