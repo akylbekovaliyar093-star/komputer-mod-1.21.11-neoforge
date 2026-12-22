@@ -1,9 +1,21 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {"item": "minecraft:slime_ball"},
-    {"item": "minecraft:redstone"},
-    {"item": "minecraft:quartz"}
+    {
+      "type": "minecraft:item",
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "type": "minecraft:item",
+      "item": "minecraft:redstone"
+    },
+    {
+      "type": "minecraft:item",
+      "item": "minecraft:quartz"
+    }
   ],
-  "result": {"id": "komputer:thermal_paste", "count": 1}
+  "result": {
+    "id": "komputer:thermal_paste",
+    "count": 1
+  }
 }
