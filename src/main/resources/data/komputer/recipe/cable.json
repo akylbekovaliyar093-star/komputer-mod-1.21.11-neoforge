@@ -1,1 +1,26 @@
-{"type":"minecraft:crafting_shaped","pattern":[" C ","IRI"," C "],"key":{"C":{"item":"minecraft:copper_ingot"},"I":{"item":"minecraft:iron_nugget"},"R":{"item":"minecraft:redstone"}},"result":{"id":"komputer:cable","count":4}}
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "IRI",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "type": "minecraft:item",
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "type": "minecraft:item",
+      "item": "minecraft:iron_nugget"
+    },
+    "R": {
+      "type": "minecraft:item",
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "komputer:cable",
+    "count": 4
+  }
+}
