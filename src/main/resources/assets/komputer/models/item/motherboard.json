@@ -1,70 +1,75 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "minecraft:item/emerald"
+    "layer0": "minecraft:block/green_concrete",
+    "pcb": "minecraft:block/green_concrete",
+    "socket": "minecraft:block/light_gray_concrete",
+    "ram": "minecraft:block/black_concrete",
+    "chip": "minecraft:block/redstone_block",
+    "gold": "minecraft:block/yellow_concrete"
   },
   "elements": [
     {
       "from": [
-        1,
+        0,
         1,
         1
       ],
       "to": [
-        15,
+        16,
         3,
         15
       ],
       "faces": {
         "north": {
-          "texture": "#layer0"
+          "texture": "#pcb"
         },
         "south": {
-          "texture": "#layer0"
+          "texture": "#pcb"
         },
         "east": {
-          "texture": "#layer0"
+          "texture": "#pcb"
         },
         "west": {
-          "texture": "#layer0"
+          "texture": "#pcb"
         },
         "up": {
-          "texture": "#layer0"
+          "texture": "#pcb"
         },
         "down": {
-          "texture": "#layer0"
+          "texture": "#pcb"
         }
       }
     },
     {
       "from": [
-        3,
+        2,
         3,
         3
       ],
       "to": [
         7,
         5,
-        7
+        8
       ],
       "faces": {
         "north": {
-          "texture": "#layer0"
+          "texture": "#socket"
         },
         "south": {
-          "texture": "#layer0"
+          "texture": "#socket"
         },
         "east": {
-          "texture": "#layer0"
+          "texture": "#socket"
         },
         "west": {
-          "texture": "#layer0"
+          "texture": "#socket"
         },
         "up": {
-          "texture": "#layer0"
+          "texture": "#socket"
         },
         "down": {
-          "texture": "#layer0"
+          "texture": "#socket"
         }
       }
     },
@@ -72,63 +77,127 @@
       "from": [
         9,
         3,
-        4
+        3
       ],
       "to": [
-        13,
+        14,
         5,
         8
       ],
       "faces": {
         "north": {
-          "texture": "#layer0"
+          "texture": "#ram"
         },
         "south": {
-          "texture": "#layer0"
+          "texture": "#ram"
         },
         "east": {
-          "texture": "#layer0"
+          "texture": "#ram"
         },
         "west": {
-          "texture": "#layer0"
+          "texture": "#ram"
         },
         "up": {
-          "texture": "#layer0"
+          "texture": "#ram"
         },
         "down": {
-          "texture": "#layer0"
+          "texture": "#ram"
         }
       }
     },
     {
       "from": [
-        4,
+        3,
         3,
         10
       ],
       "to": [
-        7,
+        6,
         5,
         13
       ],
       "faces": {
         "north": {
-          "texture": "#layer0"
+          "texture": "#chip"
         },
         "south": {
-          "texture": "#layer0"
+          "texture": "#chip"
         },
         "east": {
-          "texture": "#layer0"
+          "texture": "#chip"
         },
         "west": {
-          "texture": "#layer0"
+          "texture": "#chip"
         },
         "up": {
-          "texture": "#layer0"
+          "texture": "#chip"
         },
         "down": {
-          "texture": "#layer0"
+          "texture": "#chip"
+        }
+      }
+    },
+    {
+      "from": [
+        9,
+        3,
+        10
+      ],
+      "to": [
+        13,
+        5,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#chip"
+        },
+        "south": {
+          "texture": "#chip"
+        },
+        "east": {
+          "texture": "#chip"
+        },
+        "west": {
+          "texture": "#chip"
+        },
+        "up": {
+          "texture": "#chip"
+        },
+        "down": {
+          "texture": "#chip"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        1,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#gold"
+        },
+        "south": {
+          "texture": "#gold"
+        },
+        "east": {
+          "texture": "#gold"
+        },
+        "west": {
+          "texture": "#gold"
+        },
+        "up": {
+          "texture": "#gold"
+        },
+        "down": {
+          "texture": "#gold"
         }
       }
     }
