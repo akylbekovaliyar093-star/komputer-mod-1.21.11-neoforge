@@ -7,15 +7,19 @@
   ],
   "key": {
     "A": {
+      "type": "minecraft:item",
       "item": "minecraft:iron_ingot"
     },
     "B": {
+      "type": "minecraft:item",
       "item": "minecraft:redstone"
     },
     "C": {
+      "type": "minecraft:item",
       "item": "minecraft:diamond"
     },
     "D": {
+      "type": "minecraft:item",
       "item": "minecraft:redstone"
     }
   },
