@@ -1,1 +1,26 @@
-{"type":"minecraft:crafting_shaped","pattern":["IRI","RCR","IRI"],"key":{"I":{"item":"minecraft:iron_nugget"},"R":{"item":"minecraft:redstone"},"C":{"item":"minecraft:copper_ingot"}},"result":{"id":"komputer:redstone_circuit","count":1}}
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "RCR",
+    "IRI"
+  ],
+  "key": {
+    "I": {
+      "type": "minecraft:item",
+      "item": "minecraft:iron_nugget"
+    },
+    "R": {
+      "type": "minecraft:item",
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "type": "minecraft:item",
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "id": "komputer:redstone_circuit",
+    "count": 1
+  }
+}
