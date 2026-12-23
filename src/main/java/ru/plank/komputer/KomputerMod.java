@@ -38,6 +38,8 @@ public final class KomputerMod {
     public static final DeferredItem<Item> CABLE = part("cable");
     public static final DeferredItem<Item> REDSTONE_CIRCUIT = part("redstone_circuit");
     public static final DeferredItem<Item> COOLING_FAN = part("cooling_fan");
+    public static final DeferredItem<Item> DOUBLE_FAN = part("double_fan");
+    public static final DeferredItem<Item> TRIPLE_FAN = part("triple_fan");
     public static final DeferredItem<Item> THERMAL_PASTE = part("thermal_paste");
 
     public static final DeferredItem<Item> GPU_2GB = part("gpu_2gb");
@@ -67,7 +69,7 @@ public final class KomputerMod {
             output.accept(SSD.get()); output.accept(SSD_128GB.get()); output.accept(SSD_256GB.get());
             output.accept(SSD_512GB.get()); output.accept(SSD_1TB.get());
             output.accept(POWER_SUPPLY.get()); output.accept(CABLE.get()); output.accept(REDSTONE_CIRCUIT.get());
-            output.accept(COOLING_FAN.get()); output.accept(THERMAL_PASTE.get());
+            output.accept(COOLING_FAN.get()); output.accept(DOUBLE_FAN.get()); output.accept(TRIPLE_FAN.get()); output.accept(THERMAL_PASTE.get());
         }).build());
 
     public KomputerMod(IEventBus modBus) {

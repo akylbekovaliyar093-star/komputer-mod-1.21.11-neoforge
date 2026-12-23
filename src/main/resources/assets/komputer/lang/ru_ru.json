@@ -23,5 +23,7 @@
   "item.komputer.ssd_128gb": "SSD 128 GB",
   "item.komputer.ssd_256gb": "SSD 256 GB",
   "item.komputer.ssd_512gb": "SSD 512 GB",
-  "item.komputer.ssd_1tb": "SSD 1 TB"
+  "item.komputer.ssd_1tb": "SSD 1 TB",
+  "item.komputer.double_fan": "Вентилятор Double (2 шт.)",
+  "item.komputer.triple_fan": "Вентилятор Triple (3 шт.)"
 }

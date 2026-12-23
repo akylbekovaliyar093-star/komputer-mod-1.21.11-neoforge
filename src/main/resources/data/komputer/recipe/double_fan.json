@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FIF",
+    " I ",
+    "   "
+  ],
+  "key": {
+    "F": {
+      "type": "minecraft:item",
+      "item": "komputer:cooling_fan"
+    },
+    "I": {
+      "type": "minecraft:item",
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "komputer:double_fan",
+    "count": 1
+  }
+}

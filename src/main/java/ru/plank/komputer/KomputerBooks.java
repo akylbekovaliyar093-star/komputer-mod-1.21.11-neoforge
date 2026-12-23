@@ -11,7 +11,7 @@ import net.minecraft.world.item.component.WrittenBookContent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent.PlayerLoggedInEvent;
 
 public final class KomputerBooks {
-    private static final String BOOK_TITLE = "Komputer Recipes 0.2.1";
+    private static final String BOOK_TITLE = "Komputer Recipes 0.3.0";
     private KomputerBooks() {}
 
     public static void onPlayerLogin(PlayerLoggedInEvent event) {
@@ -23,7 +23,7 @@ public final class KomputerBooks {
         }
 
         List<Filterable<Component>> pages = List.of(
-            page("KOMPUTER\nALPHA CONTINUATION 0.2.1\n\nПолный справочник рецептов деталей.\n\nСетка верстака показана сверху вниз. Пробел — пустая ячейка."),
+            page("KOMPUTER\nBETA START 0.3.0\n\nПолный справочник рецептов деталей.\n\nСетка верстака показана сверху вниз. Пробел — пустая ячейка."),
             page("ВИДЕОКАРТА 2 GB\nABA / BCB / ABA\nA — железный слиток\nB — редстоун\nC — лазурит\n\nВИДЕОКАРТА 4 GB\nABA / BCB / ABA\nA — железо, B — редстоун, C — алмаз."),
             page("ВИДЕОКАРТА 8 GB\nABA / BCB / ABA\nA — золото\nB — редстоун\nC — алмаз\n\nВИДЕОКАРТА 16 GB\nABA / BCB / ABA\nA — золото, B — алмаз, C — изумруд."),
             page("RAM 4 GB\nAAA / BCB / AAA\nA — железо\nB — редстоун\nC — кварц\n\nRAM 8 GB\nAAA / BCB / AAA\nA — железо, B — золото, C — кварц."),

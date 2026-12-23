@@ -23,5 +23,7 @@
   "item.komputer.ssd_128gb": "128 GB SSD",
   "item.komputer.ssd_256gb": "256 GB SSD",
   "item.komputer.ssd_512gb": "512 GB SSD",
-  "item.komputer.ssd_1tb": "1 TB SSD"
+  "item.komputer.ssd_1tb": "1 TB SSD",
+  "item.komputer.double_fan": "Double Fan (2 fans)",
+  "item.komputer.triple_fan": "Triple Fan (3 fans)"
 }
